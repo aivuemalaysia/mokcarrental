@@ -9,7 +9,7 @@ export const metadata: Metadata = {
  alternates:{canonical:canonicalFor('/senai-airport-car-rental')},
  openGraph:{title:'Senai Airport Car Rental in Johor Bahru | MOK',url:canonicalFor('/senai-airport-car-rental'),images:[MOK_SOCIAL_IMAGE]}
 };
-const items=[{"title":"Arrival timing","text":"Allow time after landing for bags, immigration if applicable and any onward connection."},{"title":"Handover point","text":"Confirm where and when the car is collected. Airport delivery must not be assumed."},{"title":"Documents and terms","text":"Check driver licence, ID, deposit, insurance and cancellation conditions during booking."}];
+const items=[{"title":"Arrival timing","text":"Allow time after landing for bags, immigration if applicable and any onward connection."},{"title":"Handover point","text":"Before flying, ask MOK to confirm the meeting point, pickup time and any airport handover fee. Include your flight arrival time and ask what to do if your flight is delayed."},{"title":"Documents and terms","text":"Check driver licence, ID, deposit, insurance and cancellation conditions during booking."}];
 export default function LandingPage(){
  return <main>
   <section className="bg-[#1B1D1F] pb-20 pt-36 text-white">
@@ -18,7 +18,7 @@ export default function LandingPage(){
     <p className="mt-12 text-xs font-extrabold uppercase tracking-[.2em] text-[#FF923F]">Airport rental planning</p>
     <h1 className="mt-4 max-w-4xl text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">Senai Airport Car Rental in Johor Bahru</h1>
     <p className="mt-6 max-w-3xl text-lg leading-relaxed text-[#CFD4D6]">If your journey starts at Senai International Airport (JHB), plan enough time for luggage collection and transport to the agreed handover point. Ask MOK whether an airport arrangement is possible for your dates and whether charges apply.</p>
-    <a href={MOK_BOOKING_URL} className="btn-primary mt-8">Check Available Cars <FiArrowUpRight aria-hidden="true"/></a>
+    <a href={MOK_BOOKING_URL} className="btn-primary mt-8">Check Live Cars &amp; Prices <FiArrowUpRight aria-hidden="true"/></a>
    </div>
   </section>
   <section className="bg-white py-20"><div className="container-custom max-w-5xl">

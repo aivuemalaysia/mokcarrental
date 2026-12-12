@@ -17,7 +17,7 @@ describe('MOK marketing website SEO contract', () => {
   });
 
   it('keeps existing SEO URLs while excluding admin, API and old inquiry lookup routes', () => {
-    for (const path of ['/', '/cars', '/booking', '/about', '/faq', '/contact', '/terms', '/privacy']) {
+    for (const path of ['/', '/cars', '/about', '/faq', '/contact', '/terms', '/privacy']) {
       expect(STATIC_INDEXABLE_PATHS).toContain(path);
     }
     expect(STATIC_INDEXABLE_PATHS.every((path) => !path.startsWith('/admin') && !path.startsWith('/api'))).toBe(true);

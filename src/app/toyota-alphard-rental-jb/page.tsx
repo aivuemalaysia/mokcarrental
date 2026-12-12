@@ -9,7 +9,7 @@ export const metadata: Metadata = {
  alternates:{canonical:canonicalFor('/toyota-alphard-rental-jb')},
  openGraph:{title:'Toyota Alphard Rental in Johor Bahru | MOK',url:canonicalFor('/toyota-alphard-rental-jb'),images:[MOK_SOCIAL_IMAGE]}
 };
-const items=[{"title":"Passenger comfort","text":"Compare the actual seating layout and passenger count for your group."},{"title":"Luggage capacity","text":"Consider suitcases, child seats and the space remaining with every seat occupied."},{"title":"Prices and availability","text":"Model availability, rental rates and deposit requirements depend on the current booking quotation."}];
+const items=[{"title":"Passenger comfort","text":"Compare the actual seating layout and passenger count for your group."},{"title":"Luggage capacity","text":"Tell MOK how many passengers, large suitcases and child seats you have. For a group using all seats, ask how much luggage fits with the rear row up before choosing a model."},{"title":"Prices and availability","text":"Model availability, rental rates and deposit requirements depend on the current booking quotation."}];
 export default function LandingPage(){
  return <main>
   <section className="bg-[#1B1D1F] pb-20 pt-36 text-white">
@@ -18,7 +18,7 @@ export default function LandingPage(){
     <p className="mt-12 text-xs font-extrabold uppercase tracking-[.2em] text-[#FF923F]">Premium MPV rental guide</p>
     <h1 className="mt-4 max-w-4xl text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">Toyota Alphard Rental in Johor Bahru</h1>
     <p className="mt-6 max-w-3xl text-lg leading-relaxed text-[#CFD4D6]">The Toyota Alphard is a premium multi-purpose vehicle often considered for group, family and business travel. Compare the exact vehicle generation, seating configuration and luggage needs before choosing a rental in Johor Bahru.</p>
-    <a href={MOK_BOOKING_URL} className="btn-primary mt-8">Check Available Cars <FiArrowUpRight aria-hidden="true"/></a>
+    <a href={MOK_BOOKING_URL} className="btn-primary mt-8">Check Live Cars &amp; Prices <FiArrowUpRight aria-hidden="true"/></a>
    </div>
   </section>
   <section className="bg-white py-20"><div className="container-custom max-w-5xl">

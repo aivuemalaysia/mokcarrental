@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { MOK_BOOKING_URL } from '@/lib/bookingHandoff';
 import LegalContactInfo from '@/components/LegalContactInfo';
 
 const pwaTermsUrl = 'https://app.mokcarrental.com/terms';
@@ -66,7 +67,7 @@ export default function TermsPage() {
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
                 <Link className="btn-secondary" href="/contact">Contact MOK</Link>
-                <Link className="btn-secondary" href="/booking">Go to online booking</Link>
+                <a className="btn-secondary" href={MOK_BOOKING_URL}>Go to online booking</a>
               </div>
             </div>
           </div>

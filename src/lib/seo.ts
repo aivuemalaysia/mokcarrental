@@ -16,7 +16,6 @@ export const MOK_SOCIAL_IMAGE = {
 export const STATIC_INDEXABLE_PATHS = [
   '/',
   '/cars',
-  '/booking',
   '/about',
   '/contact',
   '/faq',
