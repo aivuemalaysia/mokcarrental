@@ -1,5 +1,11 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { MOK_BOOKING_URL } from '@/lib/bookingHandoff';
+
+export const metadata: Metadata = {
+  title: 'My Bookings',
+  robots: { index: false, follow: true },
+};
 
 /**
  * Keep the existing /my-bookings URL for bookmarks and navigation, but do
